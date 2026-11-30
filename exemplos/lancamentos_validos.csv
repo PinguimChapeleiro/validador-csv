@@ -1,0 +1,4 @@
+id_lancamento,cpf_responsavel,data_operacao,valor_brl,status,conciliado,observacao
+101,123.456.789-00,2026-10-15,1500.50,APROVADO,true,Pagamento fornecedor
+102,987.654.321-11,2026-10-16,320.00,PENDENTE,sim,Compra de insumos
+103,111.222.333-44,2026-10-17,89.90,CANCELADO,0,

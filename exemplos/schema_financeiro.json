@@ -1,0 +1,44 @@
+{
+  "delimiter": ",",
+  "encoding": "utf-8",
+  "allow_extra_columns": false,
+  "columns": {
+    "id_lancamento": {
+      "type": "integer",
+      "required": true,
+      "unique": true,
+      "min": 1
+    },
+    "cpf_responsavel": {
+      "type": "string",
+      "required": true,
+      "pattern": "^\\d{3}\\.\\d{3}\\.\\d{3}-\\d{2}$"
+    },
+    "data_operacao": {
+      "type": "date",
+      "required": true,
+      "format": "%Y-%m-%d"
+    },
+    "valor_brl": {
+      "type": "float",
+      "required": true,
+      "min": 0.01,
+      "max": 1000000.00
+    },
+    "status": {
+      "type": "string",
+      "required": true,
+      "enum": ["APROVADO", "PENDENTE", "CANCELADO"]
+    },
+    "conciliado": {
+      "type": "boolean",
+      "required": false
+    },
+    "observacao": {
+      "type": "string",
+      "required": false,
+      "minLength": 3,
+      "maxLength": 150
+    }
+  }
+}
