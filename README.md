@@ -14,7 +14,7 @@ Ferramenta de linha de comando (CLI) desenvolvida em Python 3.10+ para auditar a
 - Python 3.10 ou superior
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/PinguimChapeleiro/validador-csv/
 cd validador-csv
 python -m venv .venv
 source .venv/bin/activate  # No Windows: .venv\Scripts\Activate.ps1
