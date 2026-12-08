@@ -12,6 +12,7 @@ Ferramenta de linha de comando (CLI) desenvolvida em Python 3.10+ para auditar a
 
 ## Requisitos e Instalação
 - Python 3.10 ou superior
+- Biblioteca jsonchema (pip install jsonschema)
 
 ```bash
 git clone https://github.com/PinguimChapeleiro/validador-csv/
